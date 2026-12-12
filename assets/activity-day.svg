@@ -391,7 +391,8 @@
 <rect x="852.2" y="197.3" width="12.8" height="12.8" rx="3" fill="#DAD2FB"/>
 <rect x="852.2" y="213.1" width="12.8" height="12.8" rx="3" fill="#DAD2FB"/>
 <rect x="852.2" y="228.9" width="12.8" height="12.8" rx="3" fill="#DAD2FB"/>
-<text class="m" x="32" y="288" font-size="12" fill="#6E6A8F">last 12 months · updated 2026-12-11</text>
+<rect x="852.2" y="244.6" width="12.8" height="12.8" rx="3" fill="#F1EEFA"/>
+<text class="m" x="32" y="288" font-size="12" fill="#6E6A8F">last 12 months · updated 2026-12-12</text>
 <text class="m" x="751" y="288" font-size="12" fill="#6E6A8F" text-anchor="end">less</text>
 <rect x="759" y="278" width="11" height="11" rx="2.5" fill="#F1EEFA"/>
 <rect x="774" y="278" width="11" height="11" rx="2.5" fill="#DAD2FB"/>
